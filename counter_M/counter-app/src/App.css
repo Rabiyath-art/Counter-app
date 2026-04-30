@@ -1,0 +1,81 @@
+#root {
+  width: 100%;
+}
+
+/* Full page center alignment */
+.container {
+  width: 100%;        /* full width */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Gradient background */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+}
+
+/* Card design */
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 300px;
+
+  /* Shadow for depth */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Counter number */
+.card h2 {
+  font-size: 50px;
+  margin: 20px 0;
+  color: #333;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 15px;
+}
+
+/* Common button style */
+.btn {
+  border: none;
+  padding: 10px 15px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Button colors */
+.red {
+  background-color: #e74c3c;
+}
+
+.green {
+  background-color: #2ecc71;
+}
+
+.reset {
+  background-color: #333;
+  width: 100%;
+}
+
+/* Hover effects */
+.btn:hover {
+  opacity: 0.8;
+}
+
+.card h1 {
+  font-size: 30px;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.card h2 {
+  margin: 15px 0;
+}
